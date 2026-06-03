@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/nube/static/css/main.e6c13ad2.css",
-    "main.js": "/nube/static/js/main.580c37a0.js",
+    "main.js": "/nube/static/js/main.3022907f.js",
     "static/js/453.ba4f2aac.chunk.js": "/nube/static/js/453.ba4f2aac.chunk.js",
     "index.html": "/nube/index.html",
     "main.e6c13ad2.css.map": "/nube/static/css/main.e6c13ad2.css.map",
-    "main.580c37a0.js.map": "/nube/static/js/main.580c37a0.js.map",
+    "main.3022907f.js.map": "/nube/static/js/main.3022907f.js.map",
     "453.ba4f2aac.chunk.js.map": "/nube/static/js/453.ba4f2aac.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.580c37a0.js"
+    "static/js/main.3022907f.js"
   ]
 }
